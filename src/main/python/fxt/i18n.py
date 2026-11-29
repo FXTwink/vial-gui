@@ -23,13 +23,18 @@ _installed = False
 
 
 class JsonTranslator(QTranslator):
-    """从 JSON 翻译表查词。返回空字符串表示"未翻译"，Qt 会回退原文。"""
+    """从 JSON 翻译表查词。
+
+    重要：查不到时必须返回原文（不能返回空字符串），
+    否则 Qt 会把"翻译结果为空"当成有效翻译，导致菜单项显示空白。
+    """
 
     def translate(self, context, sourceText, disambiguation=None, n=-1):  # noqa: N802
         try:
-            return tt.lookup(context, sourceText)
+            val = tt.lookup(context, sourceText)
+            return val if val else sourceText
         except Exception:
-            return ""
+            return sourceText
 
 
 def _find_resource(appctxt, rel):
@@ -54,13 +59,21 @@ def install(appctxt=None):
     if _installed:
         return _translator is not None
 
-    path = _find_resource(appctxt, "i18n/zh_CN.json")
-    if not path:
-        return False
-
+    # 主翻译表 + QMK 设置翻译表（后者覆盖全局文案，如设置项标题）
+    files = ["i18n/zh_CN.json", "i18n/qmk_settings_zh_CN.json"]
     tt.reset()
-    count = tt.load_json(path)
-    if count <= 0:
+    count = 0
+    loaded_any = False
+    for rel in files:
+        path = _find_resource(appctxt, rel)
+        if not path:
+            continue
+        loaded_any = True
+        try:
+            count += tt.load_json(path)
+        except Exception:
+            continue
+    if not loaded_any or count <= 0:
         return False
 
     try:

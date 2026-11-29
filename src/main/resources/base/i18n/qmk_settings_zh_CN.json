@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "language": "zh_CN",
+    "version": 1,
+    "updated": "2026-11-29",
+    "notes": "QMK Settings 面板翻译：来自 resources/base/qmk_settings.json 的 tab 名称与字段 title。由 ui_shim 的全局表生效。"
+  },
+  "global": {
+    "Magic": "魔术键（Magic）",
+    "Grave Escape": "重音符/转义键（Grave Escape）",
+    "Tap-Hold": "点按/长按（Tap-Hold）",
+    "Auto Shift": "自动上档（Auto Shift）",
+    "Combo": "组合键（Combo）",
+    "One Shot Keys": "单次触发键（One Shot Keys）",
+    "Mouse keys": "鼠标键（Mouse keys）",
+
+    "Swap Caps Lock and Left Control": "交换 Caps Lock 与左 Ctrl",
+    "Treat Caps Lock as Control": "把 Caps Lock 当作 Ctrl",
+    "Swap Left Alt and GUI": "交换左 Alt 与 GUI 键",
+    "Swap Right Alt and GUI": "交换右 Alt 与 GUI 键",
+    "Disable the GUI keys": "禁用 GUI 键（Win/Cmd）",
+    "Swap ` and Escape": "交换 ` 与 Esc",
+    "Swap \\ and Backspace": "交换 \\ 与退格键",
+    "Enable N-key rollover": "启用全键无冲（N-key rollover）",
+    "Swap Left Control and GUI": "交换左 Ctrl 与 GUI 键",
+    "Swap Right Control and GUI": "交换右 Ctrl 与 GUI 键",
+
+    "Always send Escape if Alt is pressed": "按住 Alt 时总是发送 Esc",
+    "Always send Escape if Control is pressed": "按住 Ctrl 时总是发送 Esc",
+    "Always send Escape if GUI is pressed": "按住 GUI 键时总是发送 Esc",
+    "Always send Escape if Shift is pressed": "按住 Shift 时总是发送 Esc",
+
+    "Tapping Term": "点按判定时长（ms）",
+    "Permissive Hold": "宽松长按（Permissive Hold）",
+    "Ignore Mod Tap Interrupt": "忽略点按中断（Ignore Mod Tap Interrupt）",
+    "Tapping Force Hold": "点按强制长按（Tapping Force Hold）",
+    "Retro Tapping": "回溯点按（Retro Tapping）",
+    "Hold On Other Key Press": "按其他键即保持（Hold On Other Key Press）",
+    "Quick Tap Term": "快速点按判定时长（ms）",
+    "Tap Code Delay": "点按码延迟（ms）",
+    "Tap Hold Caps Delay": "Caps 点按/长按延迟（ms）",
+    "Tapping Toggle": "点按切换长按",
+    "Chordal Hold": "组合长按（Chordal Hold）",
+    "Flow Tap": "流畅点按（Flow Tap）",
+
+    "Enable": "启用",
+    "Enable for modifiers": "对修饰键启用",
+    "Timeout": "超时时间（ms）",
+    "Do not Auto Shift special keys": "特殊键不自动上档",
+    "Do not Auto Shift numeric keys": "数字键不自动上档",
+    "Do not Auto Shift alpha characters": "字母键不自动上档",
+    "Enable keyrepeat": "启用按键重复",
+    "Disable keyrepeat when timeout is exceeded": "超时后停止按键重复",
+
+    "Time out period for combos": "组合键超时时间（ms）",
+
+    "Tapping this number of times holds the key until tapped once again": "连点该次数后保持，直到再次点按",
+    "Time (in ms) before the one shot key is released": "单次触发键自动释放时间（ms）",
+
+    "Delay between pressing a movement key and cursor movement": "按下移动键到光标开始移动的延迟（ms）",
+    "Time between cursor movements in milliseconds": "光标移动间隔（ms）",
+    "Step size": "步长",
+    "Maximum cursor speed at which acceleration stops": "加速停止时的最大光标速度",
+    "Time until maximum cursor speed is reached": "达到最大光标速度所需时间（ms）",
+    "Delay between pressing a wheel key and wheel movement": "按下滚轮键到滚轮开始移动的延迟（ms）",
+    "Time between wheel movements": "滚轮移动间隔（ms）",
+    "Maximum number of scroll steps per scroll action": "每次滚动的最大步数",
+    "Time until maximum scroll speed is reached": "达到最大滚动速度所需时间（ms）"
+  }
+}
