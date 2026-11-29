@@ -1,0 +1,197 @@
+{
+  "_meta": {
+    "language": "zh_CN",
+    "version": 1,
+    "updated": "2026-11-29",
+    "notes": "FXT Vial 简体中文翻译表。contexts 用于 tr(context, text)；global 用于未加 tr() 的硬编码文案（由 ui_shim 覆盖）；templates 用于动态拼接。"
+  },
+  "contexts": {
+    "Menu": {
+      "File": "文件",
+      "Keyboard layout": "键盘布局",
+      "Security": "安全",
+      "Theme": "主题",
+      "About": "关于"
+    },
+    "MenuFile": {
+      "Load saved layout...": "加载已保存布局…",
+      "Save current layout...": "保存当前布局…",
+      "Sideload VIA JSON...": "侧载 VIA JSON…",
+      "Download VIA definitions": "下载 VIA 定义",
+      "Load dummy JSON...": "加载示例 JSON…",
+      "Exit": "退出"
+    },
+    "MenuSecurity": {
+      "Unlock": "解锁",
+      "Lock": "锁定",
+      "Reboot to bootloader": "重启进入 Bootloader"
+    },
+    "MenuTheme": {
+      "System": "跟随系统"
+    },
+    "MenuAbout": {
+      "About Vial...": "关于 Vial…"
+    },
+    "MainWindow": {
+      "Refresh": "刷新",
+      "In order to fully apply the theme you should restart the application.": "主题已切换，重启应用后才能完全生效。",
+      "No devices detected. Connect a Vial-compatible device and press \"Refresh\"<br>or select \"File\" → \"Download VIA definitions\" in order to enable support for VIA keyboards.": "未检测到设备。请连接支持 Vial 的键盘并点击「刷新」，<br>或选择「文件」→「下载 VIA 定义」以支持 VIA 键盘。",
+      "Keymap": "键位映射",
+      "Layout": "布局",
+      "Macros": "宏",
+      "Lighting": "灯光",
+      "Tap Dance": "轻触功能",
+      "Combos": "组合键",
+      "Key Overrides": "按键覆盖",
+      "Alt Repeat Key": "备用重复键",
+      "QMK Settings": "QMK 设置",
+      "Matrix tester": "矩阵测试",
+      "Firmware updater": "固件更新"
+    },
+    "TabbedKeycodes": {
+      "Basic": "基础",
+      "Layers": "层",
+      "Backlight": "背光",
+      "App, Media and Mouse": "应用、媒体与鼠标",
+      "Tap Dance": "轻触功能",
+      "User": "用户",
+      "Macro": "宏",
+      "Any": "任意"
+    },
+    "Flasher": {
+      "Select file...": "选择文件…",
+      "Flash": "开始烧录",
+      "Restore current layout after flashing": "烧录后恢复当前布局"
+    },
+    "MatrixTest": {
+      "Unlock the keyboard before testing:": "测试前请先解锁键盘："
+    },
+    "KeyOverride": {
+      "Enable all": "全部启用",
+      "Disable all": "全部禁用"
+    },
+    "TapDance": {
+      "Save": "保存",
+      "Revert": "撤销修改"
+    },
+    "QmkSettings": {
+      "Save": "保存",
+      "Undo": "撤销",
+      "Reset": "重置",
+      "Reset all settings to default values?": "将所有设置恢复为默认值？"
+    },
+    "RGBConfigurator": {
+      "Underglow Effect": "底光效果",
+      "Underglow Brightness": "底光亮度",
+      "Underglow Color": "底光颜色",
+      "Backlight Brightness": "背光亮度",
+      "Backlight Breathing": "背光呼吸",
+      "RGB Effect": "RGB 效果",
+      "RGB Color": "RGB 颜色",
+      "RGB Brightness": "RGB 亮度",
+      "RGB Speed": "RGB 速度",
+      "Save": "保存"
+    },
+    "MacroRecorder": {
+      "Save": "保存",
+      "Revert": "撤销修改",
+      "Append to current": "追加到当前",
+      "Replace everything": "全部替换",
+      "Record macro": "录制宏",
+      "Stop recording": "停止录制",
+      "Add action": "添加动作",
+      "Tap Enter": "输入回车",
+      "Open Text Editor...": "打开文本编辑器…"
+    },
+    "KeymapEditor": {
+      "Layer": "层",
+      "Saved keymap belongs to a different keyboard, are you sure you want to continue?": "保存的键位映射属于另一款键盘，确定要继续吗？"
+    },
+    "AnyKeycodeDialog": {
+      "Enter an arbitrary keycode": "输入任意键码",
+      "Enter an expression": "输入表达式",
+      "Invalid input": "无效输入",
+      "Invalid input: {}": "无效输入：{}",
+      "Computed value: 0x{:X}": "计算结果：0x{:X}"
+    },
+    "TextboxWindow": {
+      "Apply": "应用",
+      "Cancel": "取消",
+      "Copy": "复制",
+      "Paste": "粘贴"
+    },
+    "Unlocker": {
+      "In order to proceed, the keyboard must be set into unlocked mode.\nYou should only perform this operation on computers that you trust.": "继续操作前，键盘必须进入解锁模式。\n请仅在你信任的电脑上执行此操作。",
+      "To exit this mode, you will need to replug the keyboard\nor select Security->Lock from the menu.": "要退出此模式，需要重新插拔键盘，\n或在菜单里选择「安全」→「锁定」。",
+      "Press and hold the following keys until the progress bar below fills up:": "按住以下按键，直到下方进度条填满："
+    },
+    "QPlatformTheme": {
+      "OK": "确定",
+      "&OK": "确定",
+      "Cancel": "取消",
+      "&Cancel": "取消",
+      "Yes": "是",
+      "&Yes": "是",
+      "No": "否",
+      "&No": "否",
+      "Apply": "应用",
+      "Close": "关闭",
+      "&Close": "关闭",
+      "Save": "保存",
+      "&Save": "保存",
+      "Discard": "放弃",
+      "Reset": "重置",
+      "Open": "打开",
+      "Help": "帮助"
+    },
+    "QDialogButtonBox": {
+      "OK": "确定",
+      "Cancel": "取消",
+      "Apply": "应用",
+      "Close": "关闭",
+      "Save": "保存",
+      "Discard": "放弃"
+    }
+  },
+  "global": {
+    "Unlock": "解锁",
+    "Reset": "重置",
+    "Enable": "启用",
+    "Last key": "上一个键",
+    "Alt key": "交替键",
+    "Allowed mods": "允许的修饰键",
+    "Options": "选项",
+    "Output key": "输出按键",
+    "Enable on layers": "启用的层",
+    "Trigger": "触发键",
+    "Trigger mods": "触发修饰键",
+    "Negative mods": "反向修饰键",
+    "Suppressed mods": "屏蔽修饰键",
+    "Replacement": "替换键",
+    "On tap": "轻触时",
+    "On hold": "长按时",
+    "On double tap": "双击时",
+    "On tap + hold": "轻触+长按时",
+    "Tapping term (ms)": "判定时长（毫秒）",
+    "Unlocker": "解锁",
+    "Vial macro": "Vial 宏",
+    "Any": "任意",
+    "About Vial": "关于 Vial",
+    "Unsupported protocol version!\nPlease download latest Vial from https://get.vial.today/": "不支持的协议版本！\n请从 https://get.vial.today/ 下载最新版 Vial。",
+    "An example keyboard UID was detected.\nPlease change your keyboard UID to be unique before you ship!": "检测到示例键盘 UID。\n出货前请将键盘 UID 改为唯一值！"
+  },
+  "templates": [
+    {
+      "pattern": "^About (.*)\\.\\.\\.$",
+      "replace": "关于 \\1…"
+    },
+    {
+      "pattern": "^About (.*)$",
+      "replace": "关于 \\1"
+    },
+    {
+      "pattern": "^Memory used by macros: (.+)/(.+)$",
+      "replace": "宏已用内存：\\1/\\2"
+    }
+  ]
+}

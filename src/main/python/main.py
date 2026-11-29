@@ -17,6 +17,7 @@ from fbs_runtime.application_context.PyQt5 import ApplicationContext
 import sys
 
 from main_window import MainWindow
+from fxt import i18n
 
 
 # http://timlehr.com/python-exception-hooks-with-qt-message-box/
@@ -77,6 +78,7 @@ if __name__ == '__main__':
         linux_keystroke_recorder()
     else:
         appctxt = VialApplicationContext()       # 1. Instantiate ApplicationContext
+        i18n.install(appctxt)                    # FXT: 安装中文翻译（须在创建窗口前）
         init_logger()
         qt_exception_hook = UncaughtHook()
         window = MainWindow(appctxt)
