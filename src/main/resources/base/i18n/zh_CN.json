@@ -176,6 +176,7 @@
     "Unlocker": "解锁",
     "Vial macro": "Vial 宏",
     "Any": "任意",
+    "Layer": "层",
     "About Vial": "关于 Vial",
     "Unsupported protocol version!\nPlease download latest Vial from https://get.vial.today/": "不支持的协议版本！\n请从 https://get.vial.today/ 下载最新版 Vial。",
     "An example keyboard UID was detected.\nPlease change your keyboard UID to be unique before you ship!": "检测到示例键盘 UID。\n出货前请将键盘 UID 改为唯一值！"
